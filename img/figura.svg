@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250"><text x="50" y="130" font-size="40">🧙 Figura</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="orb" cx="50%" cy="40%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </radialGradient>
+    <radialGradient id="gw" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="#021a1a" rx="12"/>
+  <rect x="118" y="48" width="6" height="112" rx="3" fill="#6b4c2a"/>
+  <ellipse cx="121" cy="48" rx="18" ry="18" fill="url(#gw)"/>
+  <circle cx="121" cy="48" r="11" fill="url(#orb)" stroke="#a5f3fc" stroke-width="1.5"/>
+  <circle cx="117" cy="44" r="3" fill="rgba(255,255,255,0.5)"/>
+  <path d="M75,120 Q70,162 80,178 L120,178 Q130,162 125,120 Z" fill="#1e3a5f" stroke="#1d4ed8" stroke-width="1"/>
+  <rect x="80" y="95" width="40" height="28" rx="5" fill="#2563eb"/>
+  <circle cx="100" cy="78" r="17" fill="#fde68a"/>
+  <path d="M87,88 Q100,102 113,88" fill="#d4c47a"/>
+  <circle cx="93" cy="75" r="3" fill="#1e3a5f"/>
+  <circle cx="107" cy="75" r="3" fill="#1e3a5f"/>
+  <ellipse cx="100" cy="63" rx="25" ry="6" fill="#1e3a5f"/>
+  <polygon points="100,22 75,64 125,64" fill="#1e3a5f" stroke="#3b82f6" stroke-width="1"/>
+  <text x="92" y="50" font-size="15" fill="#fbbf24">★</text>
+  <text x="40" y="62" font-size="12" fill="#22d3ee" opacity="0.8">✦</text>
+  <text x="150" y="98" font-size="10" fill="#a78bfa" opacity="0.7">✦</text>
+  <text x="30" y="138" font-size="8" fill="#fbbf24" opacity="0.6">★</text>
+</svg>

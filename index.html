@@ -1,1 +1,125 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fantasy Shop Pro</title><link rel="stylesheet" href="styles.css"></head><body><header><h1>Fantasy Shop</h1><p>Marketplace de Fantasía y Gaming</p><input id="buscar" placeholder="Buscar productos..." oninput="filtrar()"></header><section class="hero"><h2>Objetos Legendarios</h2><p>Compra, vende e intercambia.</p></section><main><div id="productos" class="grid"></div><aside><h3>🛒 Carrito</h3><ul id="carrito"></ul><p>Total: $<span id="total">0</span></p></aside></main><section><h2>Registro ProductoFantasy</h2><table border="1"><tr><th>Campo</th><th>Tipo</th></tr><tr><td>idProducto</td><td>Entero (Clave)</td></tr><tr><td>nombre</td><td>Cadena</td></tr><tr><td>categoria</td><td>Cadena</td></tr><tr><td>precio</td><td>Real</td></tr><tr><td>rareza</td><td>Cadena</td></tr></table></section><script src="app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fantasy Shop Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="toastContainer"></div>
+  <div id="cartBackdrop" class="cart-backdrop" onclick="toggleCart()"></div>
+
+  <header>
+    <div class="header-content">
+      <div class="logo">
+        <span class="logo-icon">⚔️</span>
+        <div>
+          <h1>Fantasy Shop</h1>
+          <p>Marketplace de Fantasía y Gaming</p>
+        </div>
+      </div>
+      <div class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input id="buscar" placeholder="Buscar objetos mágicos..." oninput="filtrar()">
+        <button class="search-clear" onclick="clearSearch()" id="clearBtn">✕</button>
+      </div>
+      <button class="cart-toggle" onclick="toggleCart()">
+        🛒 Carrito
+        <span id="cartBadge" class="cart-badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-content">
+      <h2>Objetos Legendarios</h2>
+      <p>Compra, vende e intercambia armas, armaduras y artefactos mágicos del mundo de la fantasía</p>
+      <div class="hero-stats">
+        <div class="stat-pill"><span class="stat-num">12</span><small>Objetos</small></div>
+        <div class="stat-pill"><span class="stat-num">5</span><small>Rarezas</small></div>
+        <div class="stat-pill"><span class="stat-num">4</span><small>Categorías</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="filters-bar">
+    <div class="category-filters">
+      <button class="filter-btn active" onclick="setCategory('todos', event)">⚡ Todos</button>
+      <button class="filter-btn" onclick="setCategory('armas', event)">⚔️ Armas</button>
+      <button class="filter-btn" onclick="setCategory('armadura', event)">🛡️ Armadura</button>
+      <button class="filter-btn" onclick="setCategory('magia', event)">🔮 Magia</button>
+      <button class="filter-btn" onclick="setCategory('coleccionables', event)">🗿 Coleccionables</button>
+    </div>
+    <div class="sort-filters">
+      <select id="rarityFilter" onchange="filtrar()">
+        <option value="">Todas las Rarezas</option>
+        <option value="Común">Común</option>
+        <option value="Raro">Raro</option>
+        <option value="Épico">Épico</option>
+        <option value="Legendario">Legendario</option>
+        <option value="Mítico">Mítico</option>
+      </select>
+      <select id="sortFilter" onchange="filtrar()">
+        <option value="">Ordenar por...</option>
+        <option value="price-asc">Precio: menor a mayor</option>
+        <option value="price-desc">Precio: mayor a menor</option>
+        <option value="name">Nombre A-Z</option>
+        <option value="rarity">Rareza</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="main-layout">
+    <main>
+      <div id="noResults" class="no-results">
+        <span>🔍</span>
+        <p>No se encontraron objetos</p>
+        <button onclick="resetFilters()">Limpiar filtros</button>
+      </div>
+      <div id="productos" class="grid"></div>
+    </main>
+
+    <aside id="cartSidebar">
+      <div class="cart-header">
+        <h3>🛒 Carrito</h3>
+        <button onclick="clearCart()" class="clear-cart">Vaciar</button>
+      </div>
+      <ul id="carrito"><li class="empty-cart">Tu carrito está vacío</li></ul>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <span>Total:</span>
+          <strong>💰 $<span id="total">0</span></strong>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">💳 Finalizar Compra</button>
+      </div>
+    </aside>
+  </div>
+
+  <div id="productModal" class="modal" onclick="closeModalOverlay(event)">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModalBtn()">✕</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <section class="schema-section">
+    <h2>📋 Registro ProductoFantasy</h2>
+    <table>
+      <thead><tr><th>Campo</th><th>Tipo</th><th>Descripción</th></tr></thead>
+      <tbody>
+        <tr><td>idProducto</td><td>Entero</td><td>Clave primaria única</td></tr>
+        <tr><td>nombre</td><td>Cadena</td><td>Nombre del objeto</td></tr>
+        <tr><td>categoria</td><td>Cadena</td><td>Tipo: armas, armadura, magia, coleccionables</td></tr>
+        <tr><td>precio</td><td>Real</td><td>Precio en monedas de oro</td></tr>
+        <tr><td>rareza</td><td>Cadena</td><td>Común / Raro / Épico / Legendario / Mítico</td></tr>
+        <tr><td>stock</td><td>Entero</td><td>Unidades disponibles</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

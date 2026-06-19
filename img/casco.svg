@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="metg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ca3af"/>
+      <stop offset="40%" stop-color="#d1d5db"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" fill="#111" rx="12"/>
+  <path d="M50,65 Q27,35 40,20 Q54,30 57,62" fill="#d4a017" stroke="#b8860b" stroke-width="1.5"/>
+  <path d="M150,65 Q173,35 160,20 Q146,30 143,62" fill="#d4a017" stroke="#b8860b" stroke-width="1.5"/>
+  <ellipse cx="100" cy="94" rx="61" ry="61" fill="url(#metg)" stroke="#4b5563" stroke-width="1.5"/>
+  <rect x="39" y="94" width="122" height="61" fill="#111"/>
+  <path d="M39,94 Q36,124 41,139 L61,139 L61,94 Z" fill="url(#metg)" stroke="#4b5563" stroke-width="1.5"/>
+  <path d="M161,94 Q164,124 159,139 L139,139 L139,94 Z" fill="url(#metg)" stroke="#4b5563" stroke-width="1.5"/>
+  <rect x="55" y="94" width="90" height="22" rx="3" fill="#374151" stroke="#4b5563" stroke-width="1.5"/>
+  <rect x="60" y="99" width="32" height="5" rx="2" fill="#111" opacity="0.8"/>
+  <rect x="100" y="99" width="40" height="5" rx="2" fill="#111" opacity="0.8"/>
+  <rect x="60" y="108" width="32" height="5" rx="2" fill="#111" opacity="0.8"/>
+  <rect x="100" y="108" width="40" height="5" rx="2" fill="#111" opacity="0.8"/>
+  <polygon points="100,44 104,55 115,55 106,61 110,72 100,65 90,72 94,61 85,55 96,55" fill="#d4a017" stroke="#b8860b" stroke-width="1"/>
+  <rect x="39" y="129" width="122" height="10" rx="3" fill="#374151" stroke="#4b5563" stroke-width="1.5"/>
+  <path d="M56,46 Q59,70 57,88" stroke="rgba(255,255,255,0.2)" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

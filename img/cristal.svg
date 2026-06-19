@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="cg1" cx="40%" cy="30%">
+      <stop offset="0%" stop-color="#a5f3fc"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </radialGradient>
+    <radialGradient id="cglow" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="#030d12" rx="12"/>
+  <ellipse cx="100" cy="130" rx="55" ry="30" fill="url(#cglow)"/>
+  <ellipse cx="100" cy="168" rx="35" ry="8" fill="rgba(0,0,0,0.5)"/>
+  <polygon points="50,80 60,105 56,140 44,140 38,105" fill="#164e63" stroke="#22d3ee" stroke-width="1" opacity="0.7"/>
+  <polygon points="75,55 85,90 80,145 65,145 55,90" fill="#0e7490" stroke="#22d3ee" stroke-width="1" opacity="0.9"/>
+  <polygon points="125,55 145,90 135,145 120,145 115,90" fill="#0e7490" stroke="#22d3ee" stroke-width="1" opacity="0.9"/>
+  <polygon points="150,80 162,105 158,140 146,140 140,105" fill="#164e63" stroke="#22d3ee" stroke-width="1" opacity="0.7"/>
+  <polygon points="100,25 120,75 110,155 90,155 80,75" fill="url(#cg1)" stroke="#a5f3fc" stroke-width="1"/>
+  <line x1="100" y1="25" x2="100" y2="155" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <line x1="80" y1="75" x2="120" y2="75" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <line x1="82" y1="105" x2="118" y2="105" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <polygon points="93,28 80,75 92,60" fill="rgba(255,255,255,0.4)"/>
+  <ellipse cx="100" cy="90" rx="11" ry="20" fill="#22d3ee" opacity="0.3"/>
+  <text x="60" y="40" font-size="12" fill="#22d3ee" opacity="0.7">✦</text>
+  <text x="145" y="55" font-size="10" fill="#a5f3fc" opacity="0.8">✦</text>
+  <text x="36" y="112" font-size="8" fill="#22d3ee" opacity="0.5">✦</text>
+  <text x="155" y="125" font-size="8" fill="#a5f3fc" opacity="0.6">✦</text>
+</svg>

@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250"><text x="50" y="130" font-size="40">🧪 Poción</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <radialGradient id="liquid" cx="40%" cy="40%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0.9"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="#0a0a1a" rx="12"/>
+  <ellipse cx="100" cy="120" rx="50" ry="50" fill="url(#glow)"/>
+  <path d="M68,90 Q65,145 80,160 Q100,175 120,160 Q135,145 132,90 Z" fill="url(#liquid)" stroke="#4c1d95" stroke-width="1.5"/>
+  <path d="M75,100 Q73,130 78,150" stroke="rgba(255,255,255,0.3)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="100" cy="90" rx="32" ry="5" fill="#8b5cf6" opacity="0.8"/>
+  <circle cx="90" cy="120" r="4" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="110" cy="135" r="3" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="95" cy="150" r="2.5" fill="rgba(255,255,255,0.25)"/>
+  <rect x="88" y="60" width="24" height="32" rx="4" fill="#4c1d95" stroke="#3b1683"/>
+  <rect x="85" y="50" width="30" height="14" rx="5" fill="#92400e"/>
+  <rect x="76" y="112" width="48" height="28" rx="4" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <line x1="80" y1="120" x2="120" y2="120" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+  <line x1="80" y1="127" x2="114" y2="127" stroke="rgba(255,255,255,0.35)" stroke-width="1.5"/>
+  <text x="153" y="78" font-size="13" fill="#a78bfa" opacity="0.8">✦</text>
+  <text x="37" y="92" font-size="10" fill="#a78bfa" opacity="0.6">✦</text>
+  <text x="150" y="155" font-size="8" fill="#c4b5fd" opacity="0.6">✦</text>
+</svg>

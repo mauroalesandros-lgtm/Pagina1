@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250"><text x="50" y="130" font-size="40">⚔️ Espada</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="blade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#aaa"/>
+      <stop offset="50%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#888"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%">
+      <stop offset="0%" stop-color="#ff8c00" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff4500" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="200" height="200" fill="#1a0a05" rx="12"/>
+  <ellipse cx="100" cy="70" rx="30" ry="65" fill="url(#glow)"/>
+  <polygon points="100,18 108,105 100,112 92,105" fill="url(#blade)" stroke="#777" stroke-width="0.8"/>
+  <line x1="100" y1="22" x2="100" y2="100" stroke="rgba(0,0,0,0.3)" stroke-width="2"/>
+  <rect x="72" y="105" width="56" height="9" rx="3" fill="#d4a017" stroke="#b8860b"/>
+  <circle cx="76" cy="109" r="4" fill="#c0392b"/>
+  <circle cx="124" cy="109" r="4" fill="#c0392b"/>
+  <rect x="92" y="114" width="16" height="48" rx="5" fill="#5d2e0c"/>
+  <line x1="92" y1="119" x2="108" y2="119" stroke="#3d1e08" stroke-width="2"/>
+  <line x1="92" y1="126" x2="108" y2="126" stroke="#3d1e08" stroke-width="2"/>
+  <line x1="92" y1="133" x2="108" y2="133" stroke="#3d1e08" stroke-width="2"/>
+  <line x1="92" y1="140" x2="108" y2="140" stroke="#3d1e08" stroke-width="2"/>
+  <line x1="92" y1="147" x2="108" y2="147" stroke="#3d1e08" stroke-width="2"/>
+  <circle cx="100" cy="168" r="10" fill="#d4a017" stroke="#b8860b"/>
+  <circle cx="100" cy="168" r="5" fill="#ff8c00"/>
+  <line x1="97" y1="24" x2="95" y2="95" stroke="white" stroke-width="1.5" opacity="0.6"/>
+</svg>
